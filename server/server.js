@@ -101,7 +101,7 @@ app.use(morgan("dev"));
 // Global API rate limiter
 // =====================================================
 
-app.use("/api", apiLimiter);
+// app.use("/api", apiLimiter);
 
 // =====================================================
 // Routes
