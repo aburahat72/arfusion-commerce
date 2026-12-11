@@ -4,7 +4,7 @@
 
 import { useState } from "react";
 import { ShoppingCart, Mail, Lock, Eye, EyeOff, Check } from "lucide-react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { GoogleLogin } from "@react-oauth/google";
 
 import { useAuth } from "../../context/AuthContext";
@@ -784,8 +784,8 @@ function Login() {
                 Remember me
               </label>
 
-              <a
-                href="/forgot-password"
+              <Link
+                to="/forgot-password"
                 className="
                   text-[11.5px]
                   font-semibold
@@ -795,7 +795,7 @@ function Login() {
                 "
               >
                 Forgot password?
-              </a>
+              </Link>
             </div>
 
             {/* =================================================
@@ -867,8 +867,8 @@ function Login() {
             "
           >
             Don't have an account?{" "}
-            <a
-              href="/register"
+            <Link
+              to="/register"
               className="
                 font-semibold
                 text-[#5D35D3]
@@ -876,7 +876,7 @@ function Login() {
               "
             >
               Create account
-            </a>
+            </Link>
           </p>
 
           {/* =================================================
